@@ -12,8 +12,20 @@ go();addEventListener('hashchange',go);addEventListener('popstate',go);})();
 <title>Yael Bein Portfolio</title>
   <script type="module" crossorigin src="./assets/index-DT6FmTBD.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-DVqONtYu.css">
+<style>
+@font-face{font-family:"Mona Sans";src:url(Mona-Sans.woff2) format("woff2");font-weight:200 900;font-stretch:75% 125%}
+#root nav.fixed{display:none !important}
+#site-nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid #e6e6e9;font:17px/1.6 "Mona Sans",system-ui,sans-serif;color:#18181b}
+#site-nav .wrap{max-width:1520px;margin:0 auto;padding:0 max(4vw,16px);display:flex;align-items:center;gap:28px;height:64px;box-sizing:border-box}
+#site-nav .brand{font-weight:650;margin-right:auto;letter-spacing:-.01em;color:#18181b;text-decoration:none;font-size:17px}
+#site-nav a.l{text-decoration:none;font-size:15px;color:#5f6168}
+#site-nav a.l:hover{color:#18181b}
+@media(max-width:700px){#site-nav a.l{display:none}}
+</style>
 </head>
 <body>
+<nav id="site-nav"><div class="wrap"><a class="brand" href="index.html">Yael Bein</a><a class="l" href="index.html#work">Work</a><a class="l" href="index.html#about">About</a><a class="l" href="index.html#contact">Let's talk</a></div></nav>
+
 <div id="root"></div>
 </body>
 </html>
